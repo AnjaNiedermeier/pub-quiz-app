@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* Custom Pub Theme Styles */
+:root {
+  --wood-dark: #2C1810;
+  --wood-medium: #5D4037;
+  --wood-light: #8D6E63;
+  --cream: #FDF5E6;
+  --parchment: #F5E6D3;
+  --accent-red: #8B0000;
+  --accent-green: #2E5A2E;
+  --gold: #D4AF37;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--wood-dark);
+}
+
+/* Serif headers */
+.font-pub-header {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Clean body text */
+.font-pub-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Retro double border */
+.border-retro {
+  border: 4px double var(--wood-dark);
+  box-shadow: 
+    inset 0 0 0 2px var(--parchment),
+    inset 0 0 0 4px var(--wood-medium),
+    0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Vintage card effect */
+.card-vintage {
+  background: linear-gradient(135deg, #FDF5E6 0%, #F5E6D3 100%);
+  border-radius: 12px;
+  position: relative;
+}
+
+.card-vintage::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* Pub button style - minimalistic */
+.btn-pub {
+  background: var(--wood-medium);
+  color: var(--cream);
+  border: none;
+  transition: all 0.2s ease;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-pub:hover {
+  background: var(--wood-dark);
+}
+
+.btn-pub:active {
+  transform: scale(0.98);
+}
+
+/* Accent buttons */
+.btn-accent-red {
+  background: var(--accent-red);
+}
+
+.btn-accent-red:hover {
+  background: #6B0000;
+}
+
+.btn-accent-green {
+  background: var(--accent-green);
+}
+
+.btn-accent-green:hover {
+  background: #1E4A1E;
+}
+
+/* Ranking medal styles */
+.rank-gold {
+  background: linear-gradient(135deg, #FFD700 0%, #DAA520 50%, #B8860B 100%);
+  border: 2px solid #8B6914;
+}
+
+.rank-silver {
+  background: linear-gradient(135deg, #E8E8E8 0%, #C0C0C0 50%, #A8A8A8 100%);
+  border: 2px solid #808080;
+}
+
+.rank-bronze {
+  background: linear-gradient(135deg, #E67E22 0%, #CD7F32 50%, #A0522D 100%);
+  border: 2px solid #8B4513;
+}
